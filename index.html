@@ -1,0 +1,1008 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pranathi | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d19;
+    color: #f4f6fc;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+.container {
+    width: 88%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* HEADER */
+
+header {
+    background: #0b1221;
+    border-bottom: 1px solid #26334b;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.logo span {
+    background: #5687ff;
+    padding: 9px;
+    border-radius: 9px;
+    margin-right: 9px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #aab6ce;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active-link {
+    color: #80aaff;
+}
+
+/* PAGE NAVIGATION */
+
+.page {
+    display: block;
+    scroll-margin-top: 100px;
+}
+/* HOME */
+
+.hero {
+    padding: 100px 0;
+    background: radial-gradient(circle at 85% 20%, #192c50, transparent 40%);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.3fr .7fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.location {
+    display: inline-block;
+    color: #91b2ff;
+    background: #162644;
+    border: 1px solid #34538b;
+    border-radius: 25px;
+    padding: 6px 15px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 60px;
+    line-height: 1.2;
+}
+
+.role {
+    color: #82aaff;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.intro {
+    color: #aab6ce;
+    font-size: 14px;
+    max-width: 550px;
+}
+
+.buttons {
+    display: flex;
+    gap: 13px;
+    margin: 28px 0;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.primary {
+    background: #5687ff;
+    color: white;
+}
+
+.secondary {
+    border: 1px solid #34425d;
+    color: white;
+}
+
+.facts {
+    display: flex;
+    gap: 45px;
+    border-top: 1px solid #29364f;
+    padding-top: 22px;
+    margin-top: 25px;
+}
+
+.facts small {
+    display: block;
+    color: #8291ac;
+    font-size: 10px;
+}
+
+.facts strong {
+    font-size: 14px;
+}
+
+.profile {
+    background: #121d32;
+    border: 1px solid #30466e;
+    padding: 12px;
+    border-radius: 18px;
+}
+
+.profile img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.profile h3 {
+    padding: 12px 5px 0;
+}
+
+.profile p {
+    color: #91b2ff;
+    font-size: 12px;
+    padding: 0 5px 8px;
+}
+
+/* COMMON SECTION */
+
+.page:not(.hero) {
+    padding: 85px 0;
+    border-top: 1px solid #1b273d;
+}
+
+.section-label {
+    color: #82aaff;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.section-title {
+    font-size: 32px;
+    margin: 12px 0 30px;
+}
+
+/* ABOUT */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 22px;
+}
+
+.card {
+    background: #121d32;
+    border: 1px solid #263650;
+    border-radius: 15px;
+    padding: 27px;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #aab6ce;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid #29364f;
+    font-size: 12px;
+}
+
+.info span {
+    color: #91a0b9;
+}
+
+.info strong {
+    text-align: right;
+}
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.skill {
+    background: #121d32;
+    border: 1px solid #263650;
+    padding: 22px;
+    border-radius: 13px;
+    transition: .3s;
+}
+
+.skill:hover {
+    transform: translateY(-5px);
+    border-color: #5687ff;
+}
+
+.skill small {
+    color: #91b2ff;
+    font-size: 10px;
+}
+
+.skill h3 {
+    margin: 14px 0 8px;
+}
+
+.skill p {
+    color: #aab6ce;
+    font-size: 12px;
+}
+
+/* PROJECTS */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+.project {
+    background: #121d32;
+    border: 1px solid #263650;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: .3s;
+}
+
+.project:hover {
+    transform: translateY(-5px);
+    border-color: #5687ff;
+}
+
+.project-image {
+    height: 160px;
+    background: linear-gradient(135deg, #1b315b, #101a2c);
+    display: grid;
+    place-items: center;
+    font-size: 42px;
+}
+
+.project-content {
+    padding: 21px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-content small {
+    color: #91b2ff;
+    font-size: 10px;
+}
+
+.project-content h3 {
+    margin: 10px 0;
+    font-size: 17px;
+}
+
+.project-content p {
+    color: #aab6ce;
+    font-size: 12px;
+    flex: 1;
+    min-height: 90px;
+}
+
+.tags {
+    margin: 15px 0;
+}
+
+.tags span {
+    display: inline-block;
+    background: #253550;
+    color: #c3cde0;
+    padding: 4px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+    margin: 3px;
+}
+
+.project-content a {
+    color: #91b2ff;
+    font-size: 12px;
+}
+
+/* CERTIFICATES */
+
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.certificate-card {
+    background: #121e34;
+    border: 1px solid #293a57;
+    border-radius: 0 0 13px 13px;
+    padding: 24px 15px;
+    min-height: 245px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: .3s;
+}
+
+.certificate-card:hover {
+    transform: translateY(-5px);
+    border-color: #5686ff;
+}
+
+.certificate-category {
+    color: #70a0ff;
+    font-size: 9px;
+    margin-bottom: 15px;
+}
+
+.certificate-card h3 {
+    color: #ffffff;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.certificate-card p {
+    color: #c4d0e5;
+    font-size: 11px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.certificate-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: auto;
+    margin-bottom: 15px;
+}
+
+.certificate-tags span {
+    background: #293b5b;
+    color: #e0eaff;
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-size: 9px;
+}
+
+.certificate-card a {
+    color: #70a0ff;
+    font-size: 11px;
+}
+
+/* INTERNSHIPS */
+
+.internship-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.internship-card {
+    background: #121e34;
+    border: 1px solid #293a57;
+    border-radius: 12px;
+    padding: 24px 18px;
+    transition: .3s;
+}
+
+.internship-card:hover {
+    transform: translateY(-5px);
+    border-color: #5686ff;
+}
+
+.internship-category {
+    color: #70a0ff;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.internship-card h3 {
+    color: #fff;
+    font-size: 17px;
+    margin: 15px 0 8px;
+}
+
+.internship-card h4 {
+    color: #70a0ff;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.internship-card p {
+    color: #c4d0e5;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.internship-card .internship-duration {
+    color: #70a0ff;
+    margin-bottom: 12px;
+}
+
+.internship-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 18px;
+}
+
+.internship-tags span {
+    background: #293b5b;
+    color: #e0eaff;
+    padding: 6px 9px;
+    border-radius: 20px;
+    font-size: 10px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.contact-description {
+    color: #aab6ce;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.contact-detail {
+    display: block;
+    background: #121d32;
+    border: 1px solid #263650;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    color: #91b2ff;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.contact-detail small {
+    display: block;
+    color: #8291ac;
+    font-size: 10px;
+}
+
+.contact-detail:hover {
+    border-color: #5687ff;
+}
+.linkedin-link,
+.linkedin-link:link,
+.linkedin-link:visited {
+    color: #91b2ff !important;
+    text-decoration: none !important;
+}
+
+.linkedin-link:hover,
+.linkedin-link:active {
+    color: #ffffff !important;
+}
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #8291ac;
+    border-top: 1px solid #263650;
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+    .hero-grid,
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .projects-grid,
+    .certificate-grid,
+    .internship-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+}
+
+@media(max-width: 550px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 12px;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    h1 {
+        font-size: 43px;
+    }
+
+    .facts {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .skills-grid,
+    .projects-grid,
+    .certificate-grid,
+    .internship-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 26px;
+    }
+}
+.contact-detail {
+    color: #91b2ff;
+}
+
+.contact-detail:hover {
+    color: #ffffff;
+    border-color: #5687ff;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="container">
+        <nav>
+            <div class="logo">
+                <span>&lt; / &gt;</span> Pranathi
+            </div>
+
+            <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#internship">Internship</a>
+    <a href="#certifications">Certificates</a>
+    <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<!-- HOME PAGE -->
+<section class="hero page" id="home">
+    <div class="container hero-grid">
+
+        <div>
+            <div class="location">Coimbatore, India</div>
+
+            <h1>Pranathi</h1>
+
+            <div class="role">BE Computer Science Student</div>
+
+            <p class="intro">
+                Computer Science and Engineering student who enjoys learning new technologies and turning ideas into practical projects. Currently developing my skills in programming, web development and database management through academic learning and hands-on projects.
+            </p>
+
+            <div class="buttons">
+                <a href="#" class="btn primary" onclick="showPage('projects'); return false;">View Projects</a>
+            </div>
+
+            <div class="facts">
+                <div>
+                    <small>EDUCATION</small>
+                    <strong>B.E. CSE</strong>
+                </div>
+                <div>
+                    <small>YEAR</small>
+                    <strong>2nd Year</strong>
+                </div>
+                <div>
+                    <small>FOCUS</small>
+                    <strong>Technology</strong>
+                </div>
+            </div>
+        </div>
+
+        <div class="profile">
+            <img src="profile.jpeg" alt="Pranathi">
+            <h3>Pranathi</h3>
+            <p>Computer Science Student | VSBCETC</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT PAGE -->
+<section class="page" id="about">
+    <div class="container">
+        <div class="section-label">01 / ABOUT</div>
+        <h2 class="section-title">About</h2>
+
+        <div class="about-grid">
+            <div class="card">
+                <h3>Background</h3>
+                <p>
+                    I am pursuing my Bachelor of Engineering in Computer Science and Engineering at VSB College of Engineering Technical Campus.
+                </p>
+                <p>
+                    During my academic journey, I have been exploring programming, databases and website development. I enjoy learning by working on small projects and applying the concepts I study in class.
+                </p>
+                <p>
+                    My goal is to continue improving my technical knowledge, communication skills and ability to solve real-world problems.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Profile Overview</h3>
+                <div class="info"><span>Name</span><strong>Pranathi</strong></div>
+                <div class="info"><span>Education</span><strong>B.E CSE</strong></div>
+                <div class="info"><span>Year</span><strong>2nd Year</strong></div>
+                <div class="info"><span>College</span><strong>VSBCETC</strong></div>
+                <div class="info"><span>Location</span><strong>Coimbatore</strong></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS PAGE -->
+<section class="page" id="skills">
+    <div class="container">
+        <div class="section-label">02 / TECHNICAL SKILLS</div>
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+            <div class="skill"><small>01 / PROGRAMMING</small><h3>C Programming</h3><p>Programming fundamentals and data structures.</p></div>
+            <div class="skill"><small>02 / PROGRAMMING</small><h3>Python</h3><p>Basic programming and logical problem solving.</p></div>
+            <div class="skill"><small>03 / PROGRAMMING</small><h3>Java</h3><p>Object-oriented programming concepts.</p></div>
+            <div class="skill"><small>04 / DATABASE</small><h3>SQL</h3><p>Database concepts and query writing.</p></div>
+            <div class="skill"><small>05 / FRONTEND</small><h3>HTML</h3><p>Creating structured website layouts.</p></div>
+            <div class="skill"><small>06 / FRONTEND</small><h3>CSS</h3><p>Website styling and responsive design.</p></div>
+            <div class="skill"><small>07 / FRONTEND</small><h3>JavaScript</h3><p>Learning interactive website development.</p></div>
+            <div class="skill"><small>08 / TOOLS</small><h3>Git & GitHub</h3><p>Version control and project management.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS PAGE -->
+<section class="page" id="projects">
+    <div class="container">
+        <div class="section-label">03 / PROJECTS</div>
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid">
+
+            <div class="project">
+                <div class="project-image" aria-hidden="true"></div>
+                <div class="project-content">
+                    <small>WEB DEVELOPMENT</small>
+                    <h3>Flavora Restaurant Website</h3>
+                    <p>A restaurant website designed to present food menus, categories, special offers, shopping cart and reservation sections.</p>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <a href="#" onclick="showPage('contact'); return false;">Project Details</a>
+                </div>
+            </div>
+
+            <div class="project">
+                <div class="project-image" aria-hidden="true"></div>
+                <div class="project-content">
+                    <small>STUDENT INNOVATION</small>
+                    <h3>AgriBridge</h3>
+                    <p>SIH26193 student innovation project exploring technology-based solutions for agriculture, FoodTech and rural development.</p>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>TensorFlow</span></div>
+                    <a href="#" onclick="showPage('contact'); return false;">Project Details</a>
+                </div>
+            </div>
+
+            <div class="project">
+                <div class="project-image" aria-hidden="true"></div>
+                <div class="project-content">
+                    <small>HACKATHON PROJECT</small>
+                    <h3>Smart EV Battery Analyzer</h3>
+                    <p>A website project concept focused on presenting electric vehicle battery health information and charging optimization insights.</p>
+                    <div class="tags"><span>Python</span><span>Data Analysis</span></div>
+                    <a href="#" onclick="showPage('contact'); return false;">Project Details</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- INTERNSHIP PAGE -->
+<section class="page" id="internship">
+    <div class="container">
+        <div class="section-label">04 / INTERNSHIP</div>
+        <h2 class="section-title">Internship Experience</h2>
+
+        <div class="internship-grid">
+
+            <div class="internship-card">
+                <span class="internship-category">CYBER SECURITY</span>
+                <h3>Cyber Security Intern</h3>
+                <h4>Thiranex</h4>
+                <p class="internship-duration">June 2026 | 1 Month</p>
+                <p>Completed a one-month Cyber Security internship, gaining knowledge of cybersecurity fundamentals and practical concepts.</p>
+                <div class="internship-tags">
+                    <span>Cyber Security</span>
+                    <span>Security Fundamentals</span>
+                </div>
+            </div>
+
+            <div class="internship-card">
+                <span class="internship-category">UI/UX DESIGN</span>
+                <h3>UI/UX Design Intern</h3>
+                <h4>EdBytes</h4>
+                <p class="internship-duration">December 2026 | 1 Month</p>
+                <p>Participating in a UI/UX design internship, focusing on user interface design and user experience concepts.</p>
+                <div class="internship-tags">
+                    <span>UI/UX Design</span>
+                    <span>Figma</span>
+                    <span>Prototyping</span>
+                </div>
+            </div>
+
+            <div class="internship-card">
+                <span class="internship-category">WEB DEVELOPMENT</span>
+                <h3>Web Development Intern</h3>
+                <h4>CraffixWeb Technology</h4>
+                <p class="internship-duration">December 2026 | 1 Month</p>
+                <p>Participating in a web development internship focused on website development and front-end development concepts.</p>
+                <div class="internship-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CERTIFICATES PAGE -->
+<section class="page" id="certifications">
+    <div class="container">
+        <div class="section-label">05 / CERTIFICATIONS</div>
+        <h2 class="section-title">Learning & Achievements</h2>
+
+        <div class="certificate-grid">
+
+            <div class="certificate-card">
+                <span class="certificate-category">NPTEL CERTIFICATION</span>
+                <h3>Cloud Computing</h3>
+                <p>Elite Certificate with a consolidated score of 70%, offered by IIT Kharagpur.</p>
+                <div class="certificate-tags"><span>NPTEL</span><span>Cloud Computing</span><span>Elite</span></div>
+            </div>
+
+            <div class="certificate-card">
+                <span class="certificate-category">NPTEL CERTIFICATION</span>
+                <h3>Internet of Things (IoT)</h3>
+                <p>Achieved Elite + Silver certification in Internet of Things.</p>
+                <div class="certificate-tags"><span>NPTEL</span><span>IoT</span><span>Elite + Silver</span></div>
+            </div>
+
+            <div class="certificate-card">
+                <span class="certificate-category">JAVA PROGRAMMING</span>
+                <h3>Java Foundation</h3>
+                <p>Java Foundation certification through Infosys Springboard.</p>
+                <div class="certificate-tags"><span>Java</span><span>Programming</span></div>
+            </div>
+
+            <div class="certificate-card">
+                <span class="certificate-category">NETWORKING</span>
+                <h3>Networking Basics</h3>
+                <p>Learned fundamental networking concepts through Cisco Networking Academy.</p>
+                <div class="certificate-tags"><span>Networking</span><span>Cisco</span></div>
+            </div>
+
+            <div class="certificate-card">
+                <span class="certificate-category">ARTIFICIAL INTELLIGENCE</span>
+                <h3>Artificial Intelligence for All</h3>
+                <p>Explored fundamental concepts and applications of Artificial Intelligence.</p>
+                <div class="certificate-tags"><span>AI</span><span>Infosys</span></div>
+            </div>
+
+            <div class="certificate-card">
+                <span class="certificate-category">GENERATIVE AI</span>
+                <h3>Generative AI for All</h3>
+                <p>Learned the fundamentals and applications of Generative AI.</p>
+                <div class="certificate-tags"><span>Generative AI</span><span>Infosys</span></div>
+            </div>
+
+            <div class="certificate-card">
+                <span class="certificate-category">AI LEARNING</span>
+                <h3>The Complete AI Guide</h3>
+                <p>Learned about ChatGPT, Generative AI and related AI tools.</p>
+                <div class="certificate-tags"><span>ChatGPT</span><span>Generative AI</span><span>Udemy</span></div>
+            </div>
+
+            <div class="certificate-card">
+                <span class="certificate-category">TECHNICAL EVENT</span>
+                <h3>E-Mobility HackFest</h3>
+                <p>Participated in the technical event organized by Sri Ramakrishna Institute of Technology.</p>
+                <div class="certificate-tags"><span>HackFest</span><span>Participation</span></div>
+            </div>
+
+            <div class="certificate-card">
+                <span class="certificate-category">NATIONAL LEVEL EVENT</span>
+                <h3>VIHANSA 2K26</h3>
+                <p>Participated in Code Debugging and Auction events at the national-level techno-cultural fest.</p>
+                <div class="certificate-tags"><span>Code Debugging</span><span>Technical Event</span></div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT PAGE -->
+<section class="page" id="contact">
+    <div class="container">
+        <div class="section-label">06 / CONTACT</div>
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-grid">
+
+            <div>
+                <p class="contact-description">
+                    Feel free to contact me for internship opportunities, project discussions and professional connections.
+                </p>
+
+                <a class="contact-detail" href="mailto:pranathivelmurugan2007@gmail.com">
+                    <small>EMAIL</small>
+                    pranathivelmurugan2007@gmail.com
+                </a>
+
+                <div class="contact-detail">
+                    <small>LOCATION</small>
+                    Coimbatore, India
+                </div>
+
+                <a class="contact-detail" href="https://github.com/pranathivelmurugan2007-cpu" target="_blank" rel="noopener noreferrer">
+                    <small>GITHUB</small>
+                    GitHub Profile
+                </a>
+
+               <a class="contact-detail linkedin-link"
+                href="YOUR_LINKEDIN_URL"
+                target="_blank">
+                <small>LINKEDIN</small>
+                LinkedIn Profile
+                </a>
+            </div>
+
+            <div>
+            <div class="card">
+                <h3>Let's Connect</h3>
+                <p>
+                     Interested in learning, collaborating on projects and exploring opportunities in technology and software development.
+                </p>
+                <a class="btn primary" href="mailto:pranathivelmurugan2007@gmail.com">
+                    Send an Email
+                </a>
+            </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    @ 2026 Pranathi | Personal Portfolio
+</footer>
+
+<script>
+    function showPage(sectionId) {
+        const section = document.getElementById(sectionId);
+        if (section) {
+            section.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+    }
+
+    const navLinks = document.querySelectorAll(".nav-links a");
+    const sections = document.querySelectorAll(".page");
+
+    const observer = new IntersectionObserver((entries) => {
+        const visible = entries
+            .filter((entry) => entry.isIntersecting)
+            .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+
+        if (!visible) return;
+
+        navLinks.forEach((link) => {
+            link.classList.toggle("active-link", link.getAttribute("href") === "#" + visible.target.id);
+        });
+    }, {
+        rootMargin: "-20% 0px -65% 0px",
+        threshold: [0, 0.25, 0.5]
+    });
+
+    sections.forEach((section) => observer.observe(section));
+</script>
+</body>
+</html>
